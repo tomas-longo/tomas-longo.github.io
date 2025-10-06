@@ -89,10 +89,10 @@ html {
 }
 
 body {
-    font-size: var(--font-size-small);
+    font-size: clamp(12px, 3vw, 18px);
     font-family: var(--font-stack);
     font-weight: 400;
-    line-height: var(--line-height-normal);
+    line-height: 0.1;
     background: var(--black);
 }
 
@@ -133,7 +133,7 @@ h1 {
 
 h2 {
     font-family: 'Mechanoid', sans-serif;
-    font-size: var(--font-size-large);
+    font-size: clamp(2rem, 3vw, 5rem);
     color: var(--white);
     text-align: right;
     line-height: 60px;
@@ -147,11 +147,15 @@ h3 {
     text-align: center;
     line-height: 50px;
 }
-
+@media only screen and (max-width:700px) {
+    h3{
+        font-size: 5vw;
+    }
+}
 h4 {
     text-align: center;
     font-family: 'Sqeron', sans-serif;
-    font-size: 50px;
+    font-size: clamp(2.5rem, 3vw, 5rem);
     color: var(--black);
 }
 
@@ -338,8 +342,14 @@ a:focus {
     display: block;
     font-size: 10.5em;
     color: var(--white);
-    line-height: 140px;
+    line-height: 80%;
     padding-top: 30px;
+}
+@media only screen and (max-width:985px) {
+    .heading-primary {
+        font-size: 19VW;
+        padding-top: 0;
+    }
 }
 
 .heading-secondary{
@@ -349,7 +359,7 @@ a:focus {
 .second-name {
     margin-top: 0;
     color: var(--white);
-    line-height: 140px;
+    line-height: 80%;
 }
 
 .second-name::after{
@@ -359,6 +369,8 @@ a:focus {
     background-color: var(--orange);
     margin-top: -10px;
 }
+
+
 
 /* --------------------------------------- */
 /* ----- About ----- */
@@ -394,16 +406,71 @@ a:focus {
     object-fit: cover;
     
 }
+.Facts{
+    width: 100%;
+    margin: 50px 20px 0 20px;
+}
+.FactEntry{
+    display: flex;
+    margin: 10px 0 0 0;
+}
+
+.PlayingControllerImage{
+    width: 350px;
+    border: var(--border1);
+}
+
+.FactText{
+    text-align: left;
+    margin-left: 10px;
+    margin-right: 20px;
+}
+
+@media only screen and (max-width:985px) {
+    .about__content {
+        margin: 0 0 0 0;
+    }
+    .about__box {
+        margin: 0 0 0 10px;
+    }
+    .about__photo {
+        min-width: 150px;
+        height: 400px;
+    }
+    .ConsoleImage {
+        display: none;
+    }
+    .Facts{
+        margin: 0 0 0 0;
+    }
+
+    .PlayingControllerImage {
+        width: 100%;
+        height: 100%;
+    }
+    .FactText {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:800px) {
+    .FactEntry {
+        display: flow;
+    }
+}
 
 /* --------------------------------------- */
 /* ----- Work / Projects ----- */
 /* --------------------------------------- */
 
-.ProjectTitle {
-    background-color: var(--black);
+.ProjectStickyTop {
     position: sticky;
     top: 0;
     z-index: 1;
+}
+
+.ProjectTitle {
+    background-color: var(--black);
 }
 .ProjectTitle::before{
     content: '';
@@ -455,7 +522,7 @@ a:focus {
 .ProjectBanner {
     min-width: 350px;
     width: 350px;
-    height: 710px;
+    height: 600px;
     object-fit: cover;
     border: var(--border1);
 }
@@ -463,6 +530,7 @@ a:focus {
 .ProjectSecondContent {
     display: flex;
     flex-direction: column;
+    width: 100%;
     margin: 0 20px 0 20px;
     justify-content: space-between;
 }
@@ -471,23 +539,10 @@ a:focus {
     text-align: left;
 }
 
-.PegiAndYoutube {
+.YoutubeBox {
     display: flex;
     border: var(--border1);
     flex-direction: column;
-}
-
-.PegiIconsContainer {
-    background-color: var(--orange);
-    display: flex;
-    flex-direction: row;
-    justify-content: flex-end;
-    align-items: center;
-}
-
-.PegiIcon {
-    height: 60px;
-    margin: 4px;
 }
 
 .ProjectYoutubeLink {
@@ -500,7 +555,7 @@ a:focus {
 }
 
 .PositionTime {
-    margin: 10px;
+    margin: 0;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -509,8 +564,6 @@ a:focus {
  .ProjectPosition {
      padding: 5px;
  }
-
-
 
 .game_link_btn {
     display: flex;
@@ -530,6 +583,41 @@ a:focus {
     border: var(--border1);
 }
 
+@media only screen and (max-width:985px) {
+    .ProjectTitle_Text {
+        line-height: 35px;
+        height: 30px;
+    }
+    .ProjectTags {
+        margin: 0 0 0 0;
+    }
+    .ProjectTagBanner{
+        display: none;
+    }
+    .ProjectTagBannerFlip{
+        display: none;
+    }
+    .ProjectTagEntry{
+        margin: 0 0 0 8px;
+        padding: 0 5px 0 5px;
+    }
+    .ProjectMainContent {
+        margin: 0;
+    }
+    .ProjectSecondContent {
+        margin: 0;
+    }
+    .ProjectBanner {
+        display: none;
+    }
+    .ProjectDescription {
+        margin: 0 20px 0 20px;
+    }
+    .game_link_btn {
+        margin-right: 5px;
+    }
+}
+
 /* --------------------------------------- */
 /* ----- Contact ----- */
 /* --------------------------------------- */
@@ -543,6 +631,19 @@ a:focus {
 /* --------------------------------------- */
 
 .footer {
-    text-align: center;
-    padding: var(--gutter-medium) 0 var(--gutter-normal);
+    display: flex;
+    justify-content: center;
+    margin: 0 100px 0 100px;
+}
+
+.CatFooter {
+    width: 300px;
+    height: 200px;
+    align-self: flex-end;
+}
+
+@media only screen and (max-width:985px) {
+    .footer {
+        margin: 0 0 0 10px;
+    }
 }

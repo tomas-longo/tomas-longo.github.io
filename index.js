@@ -1,0 +1,82 @@
+async function loadExperiences() {
+    try {
+        const response = await fetch('WorkExperiences.json');
+        const experiences = await response.json();
+
+        const container = document.getElementById('experience-container');
+
+        experiences.forEach(exp => {
+            const card = document.createElement('div');
+            card.className = 'experience-card';
+            
+            
+            // Generate tags HTML
+            const tagsHtml = exp.tags
+                .map(tag => `
+                    <li class="ProjectTagBannerFlip"><img src="./images/Banner1Orange.png" alt="decorator"/></li>
+                    <li class="ProjectTagEntry">${tag}</li>
+                    <li class="ProjectTagBanner"><img src="./images/Banner1Orange.png" alt="decorator"/></li>
+                `)
+                .join(" ");
+
+            
+            card.innerHTML = `           
+                <div class="ProjectBox">
+                    <div class="ProjectStickyTop">
+                        <div class="ProjectTitle">
+                            <h2 class="ProjectTitle_Text">${exp.title}</h2>
+                        </div>
+                        
+                        <ul class="ProjectTags">
+                            ${tagsHtml}
+                        </ul>
+                    </div>
+                    
+                   <div class="ProjectMainContent">
+                        <img class="ProjectBanner" src="${exp.banner}" alt="${exp.title} banner"/>
+                        <div class="ProjectSecondContent">
+                            <!-- project description -->
+                            <p class="ProjectDescription">
+                                ${exp.gameDescription}
+                            </p>
+    
+                            <div>
+                                <!-- project link -->
+                                <div class="game_link_btn">
+                                    <a href="${exp.link}" target="_blank" title="game page"
+                                       class="btn_Full game_link">Let's play
+                                        <img src="./images/Icons/ExternalLinkl.svg" class="game_link_icon"
+                                             alt="${exp.title} Hyperlink page"> </a>
+                                </div>
+    
+                                <div class="YoutubeBox">
+                                    <iframe class="ProjectYoutubeLink"
+                                            src="${exp.youtube}"></iframe>
+                                </div>
+                            </div>
+                        </div>
+                   </div>
+                    
+                    <div class="PositionContent">
+                        <div class="PositionTime">
+                            <h4 class="ProjectDate">${exp.timeStart}</h4>
+                            <h3 class="ProjectPosition">${exp.position}</h3>
+                            <h4 class="ProjectDate">${exp.timeEnd}</h4>
+                        </div>
+                        <p class="PositionDescription">
+                            ${exp.description}
+                        </p>
+                    </div>
+                    
+                </div>
+            `;
+            
+            container.appendChild(card);
+        });
+
+    } catch (error) {
+        console.error("Error loading experiences:", error);
+    }
+}
+
+loadExperiences();

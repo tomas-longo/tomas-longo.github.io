@@ -1,0 +1,90 @@
+﻿
+
+[
+  {
+    "title": "Studio Ellipsis Game",
+    "tags": ["Horror", "PVPVE"],
+    "banner": "./images/WorkBanners/EllipsisBanner.jpg",
+    "gameDescription": "Game in development!",
+    "link": "https://funplus.com/ourstudios/studio-ellipsis/",
+    "youtube": "https://www.youtube.com/embed/AkvkFQuGqGs",
+    "position": "Tech designer",
+    "timeStart": "2024",
+    "timeEnd": "----",
+    "description": "Responsible for different elements of the game mainly world elements.<br>Developing level design tools.<br>Implementing the UI."
+  },
+  {
+    "title": "Off the grid",
+    "tags": ["100 players", "PVPVE", "Battle Royale", "Cyberpunk"],
+    "banner": "./images/WorkBanners/OffTheGridBanner.webp",
+    "gameDescription": "30 teams of 3 fight in a battle royale style to be the last team standing.<br />\nUnfolds in a big tropical island, with different locations: marina, space elevator, city, forest...<br />\nThe main mechanic  in this game is that each limb has a special ability, focused on cyberpunk there are abilities like a grappling arm, double jump legs, drone arm, smoke grenade.",
+    "link": "https://store.epicgames.com/en-US/p/off-the-grid-7e3cc5",
+    "youtube": "https://www.youtube.com/embed/v9TUYrIfgW0",
+    "position": "Tech designer",
+    "timeStart": "2022",
+    "timeEnd": "2024",
+    "description": "The game is developed in Unreal engine. <br>\nWhile I was working in this game only used the blueprint system of Unreal. <br>\nStarted in the gameplay team and later also joined the UI team.<br>\nIn both teams my role consisted in designing different game elements, prototype and implementation of the same. Would get fully responsible for the game element and would request art/audio/code to complete the feature.<br>\nExamples of things that I developed: missions, moving train, tools for level design, world interactables, menus and HUD elements."
+  },
+  {
+    "title": "Onis",
+    "tags": ["Azulejo", "Cube World", "Strategy"],
+    "banner": "./images/WorkBanners/OnisBanner.jpg",
+    "gameDescription": "Onis is a strategy-turn-based game with multiplayer features.<br> You will enter into a cubic world to steal the opponent's crown and return to your home base.<br>Winner of Most Innovative Game 2021 Playstation Portugal",
+    "link": "https://tomaslongo.itch.io/onis",
+    "youtube": "https://www.youtube.com/embed/Ttf0S2sdSc0",
+    "position": "Designer",
+    "timeStart": "2021",
+    "timeEnd": "2021",
+    "description": "Responsible for designing the mechanics and game loops of the game as well the aspect and final look.<br>Managing an indie 3 person team along with the project and helping with time management.<br>The game was the final project of university, dedicating 6 months of work, and winning some awards."
+  },
+  {
+    "title": "NJINGA",
+    "tags": ["Dialog", "Top-Down", "Educative", "Exploration"],
+    "banner": "./images/WorkBanners/NjingaBanner.jpg",
+    "gameDescription": "Njinga is a game based on true events, focused on exploration and non-violent content.<br>Explore the world in a top down environment, talk with people and solve conflicts with cunning decisions and solve puzzles to unravel mysteries. <br>Follow the historic path of Njinga, the cunning queen of Ngola kingdom while she helps her people resisting the european explorers and create diplomatic solutions for each challenge.",
+    "link": "https://njinga.itch.io/njinga-the-diplomat-warrior",
+    "youtube": "https://www.youtube.com/embed/qvsjdA7n28M",
+    "position": "Programmer",
+    "timeStart": "2020",
+    "timeEnd": "2021",
+    "description": "The game was developed in Unity, joined the team during the summer vacation after my first year of University.<br>Was the only programmer so I was responsible to put everything in Unity and code the game, had a team of artists and writers to do the remaining work.<br>Had to develop mechanics like the top down view, dialogue, and some puzzles.<br>The game was left as a vertical slice, since there were no funds and we didn't won any awards to keep the project alive."
+  },
+  {
+    "title": "Windoendo",
+    "tags": ["Simulator", "Flying", "Exploration"],
+    "banner": "./images/WorkBanners/WindoendoBanner.jpg",
+    "gameDescription": "A flying simulator where the player controls each wing separately<br>Exploring the world, creating astounding maneuvers like twists, dives, and rolls, while trying to achieving max velocity.",
+    "link": "https://tomaslongo.itch.io/windoendo",
+    "youtube": "https://www.youtube.com/embed/YqCtbb1lesU",
+    "position": "Solo Dev",
+    "timeStart": "2023",
+    "timeEnd": "----",
+    "description": "Been trying to work on this personal project on my free time.<br>The project started with the idea of separating the controls of each wind in a bird, allowing to have more expression while flying.<br>Since I am trying to go trough all the process is taking quite a lot of time, since I also need to learn the different areas where I usually don't work on, like art, animation, materials.<br>It's been quite fun to develop this game but with work I can't find that much free time and motivation to have a second project."
+  },
+  {
+    "title": "Point of view",
+    "tags": ["1V1", "Global Game Jam", "Flat colors"],
+    "banner": "./images/WorkBanners/PointOfViewBanner.jpg",
+    "gameDescription": "Try to find your opponent in a flat-colored map, gain an advantage by camouflaging on walls of your current color and finish the opponent before getting noticed!",
+    "link": "https://jdm2ggj2021.itch.io/point-of-view",
+    "youtube": "https://www.youtube.com/embed/bpW_Z6gIPFw",
+    "position": "Programmer",
+    "timeStart": "2021",
+    "timeEnd": "2021",
+    "description":"First project with multiplayer in unreal.<br>Developed in University with a group of friends for the Global Game Jam 2021.<br>The concept is quite simple but it becomes a quite fun game of tag, trying  to move around without being detected."
+  },
+  {
+    "title": "Skateboard demo",
+    "tags": ["Simulator", "Skate", "Test Project"],
+    "banner": "./images/WorkBanners/SkateboardDemoBanner.jpg",
+    "gameDescription": "Test demo for a skateboard game.<br>Go around the map, perform ollies and turn to perform points.",
+    "link": "https://tomaslongo.itch.io/skateboard-unreal",
+    "youtube": "https://www.youtube.com/embed/G5WeeFsUR-g",
+    "position": "Solo dev",
+    "timeStart": "2024",
+    "timeEnd": "2024",
+    "description": "Had to do a small test to a company who was doing a skate simulator.<br> The character has a custom movement component to maneuver the board.<br>Regarding it was done in a weekend I thing it got pretty good and shows a good basic project."
+  }
+  
+]
+
