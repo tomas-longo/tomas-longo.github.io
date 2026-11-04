@@ -3,10 +3,10 @@
 /* --------------------------------------- */
 
 @font-face {
-    font-family: 'Jost';
+    font-family: 'TextFont';
     font-style: normal;
     font-weight: 400;
-    src: url('./fonts/Jost-Regular.ttf') format('woff');
+    src: url('./fonts/JetBrainsMono-Regular.ttf') format('woff');
 }
 
 @font-face {
@@ -17,31 +17,24 @@
 }
 
 @font-face {
-    font-family: 'Mechanoid';
+    font-family: 'TitleFont';
     font-style: normal;
     font-weight: 500;
-    src: url('./fonts/Mechanoid.ttf') format('woff');
+    src: url('./fonts/CatV_6x12_9.ttf') format('woff');
 }
 
 @font-face {
-    font-family: 'Cyberion';
+    font-family: 'Title2Font';
     font-style: normal;
     font-weight: 500;
-    src: url('./fonts/Cyberion-Demo.otf') format('woff');
-}
-
-@font-face {
-    font-family: 'Sqeron';
-    font-style: normal;
-    font-weight: 500;
-    src: url('./fonts/Sqeron Regular.ttf') format('woff');
+    src: url('./fonts/CatV_6x12_9.ttf') format('woff');
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: inherit;
-    color: var(--black);
+    color: var(--color1);
     text-align: justify;
     line-height: 25px;
 }
@@ -53,14 +46,14 @@
     --font-size-medium-1: 3.6rem;
     --font-size-large: 5rem;
     --font-size-huge: 7rem;
-    --font-stack: 'Jost', sans-serif;
+    --font-stack: 'TextFont', sans-serif;
 
     --line-height-normal: 1.7;
     --line-height-small: 1.2;
 
-    --black: #22252e;
-    --orange: #f5630d;
-    --white: #f1ece3;
+    --color1: #22252e;
+    --color2: #f5630d;
+    --color3: #f1ece3;
     --transparent: rgba(0, 0, 0, 0);
 
     --container-max-width: 1180px;
@@ -74,14 +67,14 @@
     --gutter-small-1: 2.5rem;
     --gutter-small: 2rem;
     
-    --border1: 3px solid var(--black);
+    --border1: 3px solid var(--color1);
 }
 
 /* Scrollbar style */
 ::-webkit-scrollbar {width: 20px}
-::-webkit-scrollbar-track {background: var(--black)}
-::-webkit-scrollbar-thumb {background: var(--white)}
-::-webkit-scrollbar-thumb:hover {background: var(--orange)}
+::-webkit-scrollbar-track {background: var(--color1)}
+::-webkit-scrollbar-thumb {background: var(--color3)}
+::-webkit-scrollbar-thumb:hover {background: var(--color2)}
 
 
 html {
@@ -93,7 +86,7 @@ body {
     font-family: var(--font-stack);
     font-weight: 400;
     line-height: 0.1;
-    background: var(--black);
+    background: var(--color1);
 }
 
 .row {
@@ -107,7 +100,7 @@ body {
 }
 
 .content {
-    background: var(--white);
+    background: var(--color3);
     scroll-behavior: smooth;
     scroll-snap-type: y mandatory;
 }
@@ -126,24 +119,24 @@ img {
 /* --------------------------------------- */
 
 h1 {
-    color: var(--white);
+    color: var(--color3);
     font-family: 'Nemesys', sans-serif;
     line-height: 100px;
 }
 
 h2 {
-    font-family: 'Mechanoid', sans-serif;
+    font-family: 'TitleFont', sans-serif;
     font-size: clamp(2rem, 3vw, 5rem);
-    color: var(--white);
+    color: var(--color3);
     text-align: right;
     line-height: 60px;
 }
 
 h3 {
-    font-family: 'Mechanoid', sans-serif;
+    font-family: 'Title2Font', sans-serif;
     font-size: var(--font-size-medium-1);
-    color: var(--white);
-    background: var(--black);
+    color: var(--color3);
+    background: var(--color1);
     text-align: center;
     line-height: 50px;
 }
@@ -154,9 +147,9 @@ h3 {
 }
 h4 {
     text-align: center;
-    font-family: 'Sqeron', sans-serif;
+    font-family: 'Title2Font', sans-serif;
     font-size: clamp(2.5rem, 3vw, 5rem);
-    color: var(--black);
+    color: var(--color1);
 }
 
 /* --------------------------------------- */
@@ -164,9 +157,9 @@ h4 {
 /* --------------------------------------- */
 
 a {
-    color: var(--white);
+    color: var(--color3);
     font-weight: 400;
-    font-family: 'Jost', sans-serif;
+    font-family: 'TextFont', sans-serif;
     transition: all .2s;
     outline: 2px solid transparent;
 }
@@ -177,12 +170,12 @@ a {
 
 button:focus,
 a:focus {
-    outline: 2px solid var(--orange);
+    outline: 2px solid var(--color2);
 }
 
 
 .link:hover {
-    color: var(--orange);
+    color: var(--color2);
 }
 
 .btn {
@@ -207,7 +200,7 @@ a:focus {
     top: 0;
     left: 0;
     right: 100%;
-    background: var(--black);
+    background: var(--color1);
     height: 100%;
     transition: all 0.2s cubic-bezier(1, 0.68, 0.16, 0.9);
 }
@@ -215,7 +208,7 @@ a:focus {
 .btn:hover::after,
 .btn:focus::after {
     right: 0;
-    background: var(--orange);
+    background: var(--color2);
 }
 
 .btn_Full{
@@ -223,16 +216,16 @@ a:focus {
     display: block;
     padding: 0.5rem 2rem;
     text-decoration: none;
-    font-family: 'Sqeron', sans-serif;
+    font-family: 'TitleFont', sans-serif;
     transition: all 0.4s;
     cursor: pointer;
-    background: var(--orange);
+    background: var(--color2);
 }
 
 .btn_Full:hover,
 .btn_Full:focus {
-    background: var(--black);
-    color: var(--orange);
+    background: var(--color1);
+    color: var(--color2);
 }
 
 .link__text {
@@ -251,7 +244,7 @@ a:focus {
     top: 0;
     left: 0;
     right: 100%;
-    background: var(--white);
+    background: var(--color3);
     height: 100%;
     transition: all 0.2s cubic-bezier(1, 0.68, 0.16, 0.9);
 }
@@ -263,7 +256,7 @@ a:focus {
 .link__text:hover::after,
 .link__text:focus:after {
     right: 0;
-    background: var(--orange);
+    background: var(--color2);
 }
 
 .link__text span {
@@ -277,7 +270,7 @@ a:focus {
 
 .nav {
     position: fixed;
-    background: var(--white);
+    background: var(--color3);
     height: 100%;
 
     margin-left: -50px;
@@ -291,7 +284,7 @@ a:focus {
 
 .nav__item{
     writing-mode: vertical-rl;
-    color: var(--black);
+    color: var(--color1);
 }
 
 .nav__link {
@@ -311,18 +304,18 @@ a:focus {
     right: 100%;
     display: inline-block;
     height: 1rem;
-    background: var(--orange);
+    background: var(--color2);
     transition: all 0.25s cubic-bezier(1, 0.68, 0.16, 0.9);
 }
 
 .nav__link:hover {
-    color: var(--orange);
+    color: var(--color2);
 }
 
 .nav__link:hover::after {
     right: 0;
     height: 2px;
-    background: var(--orange);
+    background: var(--color2);
 }
 
 .social-image {
@@ -335,13 +328,13 @@ a:focus {
 /* --------------------------------------- */
 
 .header {
-    background-color: var(--black);
+    background-color: var(--color1);
 }
 
 .heading-primary {
     display: block;
     font-size: 10.5em;
-    color: var(--white);
+    color: var(--color3);
     line-height: 80%;
     padding-top: 30px;
 }
@@ -353,12 +346,12 @@ a:focus {
 }
 
 .heading-secondary{
-    color: var(--orange);
+    color: var(--color2);
 }
 
 .second-name {
     margin-top: 0;
-    color: var(--white);
+    color: var(--color3);
     line-height: 80%;
 }
 
@@ -366,7 +359,7 @@ a:focus {
     content: '';
     display: block;
     height: 10px;
-    background-color: var(--orange);
+    background-color: var(--color2);
     margin-top: -10px;
 }
 
@@ -391,11 +384,6 @@ a:focus {
 
 .about__text {
     margin: 0 5px 0 5px;
-}
-
-.ConsoleImage {
-    width: 200px;
-    filter: grayscale(100%);
 }
 
 .about__photo {
@@ -470,7 +458,7 @@ a:focus {
 }
 
 .ProjectTitle {
-    background-color: var(--black);
+    background-color: var(--color1);
 }
 .ProjectTitle::before{
     content: '';
@@ -497,9 +485,9 @@ a:focus {
 
 .ProjectTagEntry {
     float: right;
-    background-color: var(--orange);
-    font-family: 'Sqeron', sans-serif;
-    color: var(--black);
+    background-color: var(--color2);
+    font-family: 'TextFont', sans-serif;
+    color: var(--color1);
 }
 
 .ProjectTagBanner {
@@ -555,7 +543,7 @@ a:focus {
 }
 
 .PositionTime {
-    margin: 0;
+    margin: 20px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;

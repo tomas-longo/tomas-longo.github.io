@@ -18,8 +18,11 @@ async function loadExperiences() {
                     <li class="ProjectTagBanner"><img src="./images/Banner1Orange.png" alt="decorator"/></li>
                 `)
                 .join(" ");
-
             
+            let video = "";
+                if (exp.youtube && exp.youtube !== "None")
+                    {video = `<div class=\"YoutubeBox\"><iframe class=\"ProjectYoutubeLink\"src=\"${exp.youtube}\"></iframe></div>`}
+
             card.innerHTML = `           
                 <div class="ProjectBox">
                     <div class="ProjectStickyTop">
@@ -48,11 +51,9 @@ async function loadExperiences() {
                                         <img src="./images/Icons/ExternalLinkl.svg" class="game_link_icon"
                                              alt="${exp.title} Hyperlink page"> </a>
                                 </div>
-    
-                                <div class="YoutubeBox">
-                                    <iframe class="ProjectYoutubeLink"
-                                            src="${exp.youtube}"></iframe>
-                                </div>
+                                
+                                ${video}
+                                
                             </div>
                         </div>
                    </div>
