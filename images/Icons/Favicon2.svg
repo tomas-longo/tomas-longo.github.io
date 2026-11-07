@@ -1,0 +1,13 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN" "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<!-- Created using Krita: https://krita.org -->
+<svg xmlns="http://www.w3.org/2000/svg" 
+    xmlns:xlink="http://www.w3.org/1999/xlink"
+    xmlns:krita="http://krita.org/namespaces/svg/krita"
+    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+    width="4.608pt"
+    height="4.608pt"
+    viewBox="0 0 4.608 4.608">
+<defs/>
+<path id="shape0" transform="translate(0.633143521380144, 0.620999994324929)" fill="none" stroke="#000000" stroke-width="0.21024" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" d="M3.34486 0L0 3.34486" sodipodi:nodetypes="cc"/><path id="shape1" transform="translate(0.518186421805865, 3.66735935646665)" fill="none" stroke="#000000" stroke-width="0.504" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" d="M0 0L0.418887 0.418887" sodipodi:nodetypes="cc"/><path id="shape2" transform="translate(3.10213777862288, 0.580499960094558)" fill="none" stroke="#000000" stroke-width="0.216" stroke-linecap="square" stroke-linejoin="bevel" d="M0 0.0316325L0.925362 0L0.871775 0.945546" sodipodi:nodetypes="ccc"/><path id="shape3" transform="translate(0.943100082666126, 0.391499653906977)" fill="#000000" fill-rule="evenodd" stroke="#000000" stroke-width="0.072" stroke-linecap="square" stroke-linejoin="bevel" d="M3.32522 2.54576C1.20976 4.78942 -1.24345 2.42237 0.718508 0C0.172726 1.89511 1.3396 3.3287 3.32522 2.54576Z" sodipodi:nodetypes="ccc"/><path id="shape4" transform="translate(2.304, 1.36849776491936)" fill="none" stroke="#000000" stroke-width="0.288" stroke-linecap="square" stroke-linejoin="miter" stroke-miterlimit="2" d="M0 0L0.874803 0.874803" sodipodi:nodetypes="cc"/>
+</svg>
