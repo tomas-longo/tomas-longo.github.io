@@ -24,52 +24,54 @@ async function loadExperiences() {
                     {video = `<div class=\"YoutubeBox\"><iframe class=\"ProjectYoutubeLink\"src=\"${exp.youtube}\"></iframe></div>`}
 
             card.innerHTML = `           
-                <div class="ProjectBox">
-                    <div class="ProjectStickyTop">
-                        <div class="ProjectTitle">
-                            <h2 class="ProjectTitle_Text">${exp.title}</h2>
+                <section tabindex="0">
+                    <div class="ProjectSection">
+                        <div class="ProjectStickyTop">
+                            <div class="ProjectTitle">
+                                <h2 class="ProjectTitle_Text">${exp.title}</h2>
+                            </div>
+                            
+                            <ul class="ProjectTags">
+                                ${tagsHtml}
+                            </ul>
                         </div>
-                        
-                        <ul class="ProjectTags">
-                            ${tagsHtml}
-                        </ul>
-                    </div>
-                    
-                   <div class="ProjectMainContent">
-                        <img class="ProjectBanner" src="${exp.banner}" alt="${exp.title} banner"/>
-                        <div class="ProjectSecondContent">
-                            <!-- project description -->
-                            <p class="ProjectDescription">
-                                ${exp.gameDescription}
-                            </p>
-    
-                            <div>
-                                <!-- project link -->
-                                <div class="game_link_btn">
-                                    <a href="${exp.link}" target="_blank" title="game page"
-                                       class="btn_Full game_link">Let's play
-                                        <img src="./images/Icons/ExternalLinkl.svg" class="game_link_icon"
-                                             alt="${exp.title} Hyperlink page"> </a>
+                                                            <div class="PositionTime">
+                                        <h3 class="ProjectDate">${exp.timeStart}</h3>
+                                        <h3 class="ProjectPosition">${exp.position}</h3>
+                                        <h3 class="ProjectDate">${exp.timeEnd}</h3>
+                                    </div>
+                       <div class="ProjectMainContent">
+                            <img class="ProjectBanner" src="${exp.banner}" alt="${exp.title} banner"/>
+                            <div class="ProjectSecondContent">
+                                <!-- project description -->
+                                <p class="ProjectDescription">
+                                    ${exp.gameDescription}
+                                </p>
+        
+                                <div>
+                                    <!-- project link -->
+                                    <div class="game_link_btn">
+                                        <a href="${exp.link}" target="_blank" title="game page"
+                                           class="btn_Full game_link">Let's play
+                                            <img src="./images/Icons/ExternalLinkl.svg" class="game_link_icon"
+                                                 alt="${exp.title} Hyperlink page"> </a>
+                                    </div>
+                                    
+                                    ${video}
                                 </div>
-                                
-                                ${video}
-                                
+                            </div>
+                       </div>
+
+                        <div class="PositionContent">
+                            <div class="PositionHorizontalBox">
+                                <img src="./images/GameElements/Character_0.png" class="NPC_Character" alt="NPC character">
+                                <p class="PositionDescription">
+                                    ${exp.description}
+                                </p>
                             </div>
                         </div>
-                   </div>
-                    
-                    <div class="PositionContent">
-                        <div class="PositionTime">
-                            <h4 class="ProjectDate">${exp.timeStart}</h4>
-                            <h3 class="ProjectPosition">${exp.position}</h3>
-                            <h4 class="ProjectDate">${exp.timeEnd}</h4>
-                        </div>
-                        <p class="PositionDescription">
-                            ${exp.description}
-                        </p>
                     </div>
-                    
-                </div>
+                </section>
             `;
             
             container.appendChild(card);
