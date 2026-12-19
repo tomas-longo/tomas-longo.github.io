@@ -3,12 +3,31 @@ async function loadExperiences() {
         const response = await fetch('WorkExperiences.json');
         const experiences = await response.json();
 
-        const container = document.getElementById('experience-container');
+        const navigation_container = document.getElementById('navigation-container');
+        const work_container = document.getElementById('experience-container');
 
         experiences.forEach(exp => {
             const card = document.createElement('div');
             card.className = 'experience-card';
             
+            //Navigation 
+            const navButton = document.createElement('button');
+            navButton.className = 'nav-button';
+            
+             const navImage = document.createElement('img');
+             navImage.src = exp.navIcon;
+             navImage.alt = exp.title;
+             
+             navButton.appendChild(navImage);
+            
+            navButton.addEventListener('click', () => {
+                card.scrollIntoView({
+                    behavior: 'instant',
+                    block: 'start',
+                })
+            });
+            
+            navigation_container.appendChild(navButton);
             
             // Generate tags HTML
             const tagsHtml = exp.tags
@@ -35,11 +54,11 @@ async function loadExperiences() {
                                 ${tagsHtml}
                             </ul>
                         </div>
-                                                            <div class="PositionTime">
-                                        <h3 class="ProjectDate">${exp.timeStart}</h3>
-                                        <h3 class="ProjectPosition">${exp.position}</h3>
-                                        <h3 class="ProjectDate">${exp.timeEnd}</h3>
-                                    </div>
+                            <div class="PositionTime">
+                                <h3 class="ProjectDate">${exp.timeStart}</h3>
+                                <h3 class="ProjectPosition">${exp.position}</h3>
+                                <h3 class="ProjectDate">${exp.timeEnd}</h3>
+                            </div>
                        <div class="ProjectMainContent">
                             <img class="ProjectBanner" src="${exp.banner}" alt="${exp.title} banner"/>
                             <div class="ProjectSecondContent">
@@ -73,8 +92,8 @@ async function loadExperiences() {
                     </div>
                 </section>
             `;
-            
-            container.appendChild(card);
+
+            work_container.appendChild(card);
         });
 
     } catch (error) {
